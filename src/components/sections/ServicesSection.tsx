@@ -9,7 +9,7 @@ export function ServicesSection() {
   return (
     <section className="services-stage" id="services">
       <div className="services-layout">
-        <div className="services-copy">
+        <div className="services-copy" data-reveal>
           <p className="services-kicker">
             <span />
             Services

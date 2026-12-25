@@ -10,7 +10,7 @@ export function WhySection() {
   return (
     <section className="why-stage" id="about">
       <div className="why-layout">
-        <div>
+        <div className="why-copy" data-reveal>
           <p className="services-kicker">
             <span />
             Why Propele

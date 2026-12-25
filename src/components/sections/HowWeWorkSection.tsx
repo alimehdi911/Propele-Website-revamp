@@ -23,7 +23,7 @@ export function HowWeWorkSection() {
   return (
     <section className="method-stage" id="process">
       <div className="method-layout">
-        <div>
+        <div className="method-copy" data-reveal>
           <p className="services-kicker">
             <span />
             How we work

@@ -18,7 +18,7 @@ export function WorkSection() {
   return (
     <section className="work-stage" id="work">
       <div className="work-layout">
-        <div className="work-copy">
+        <div className="work-copy" data-reveal>
           <p className="work-meta">
             <span>Selected work</span>
             <span className="work-count">
